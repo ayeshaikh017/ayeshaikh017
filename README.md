@@ -86,9 +86,9 @@ Currently seeking Software Engineer internship opportunities to contribute, lear
 
 <div align="center">
 
-![Ayesha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayeshaikh017&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![Ayesha's GitHub Stats](https://github-readme-stats-mocha-iota-49.vercel.app/api?username=ayeshaikh017&show_icons=true&theme=dark&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshaikh017&layout=compact&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats-mocha-iota-49.vercel.app/api/top-langs/?username=ayeshaikh017&layout=compact&theme=dark&hide_border=true)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ayeshaikh017&theme=dark&hide_border=true)
 
